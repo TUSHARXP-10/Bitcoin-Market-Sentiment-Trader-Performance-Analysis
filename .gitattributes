@@ -1,0 +1,5 @@
+# Mark generated HTML files to be ignored by GitHub Linguist
+visualizations/*.html linguist-generated
+
+# Ensure Jupyter notebooks are recognized as Python
+*.ipynb linguist-language=Python
